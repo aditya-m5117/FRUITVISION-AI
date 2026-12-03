@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.tools/
+
+# Datasets & Archives (too large for Git)
+archive.zip
+archive (1).zip
+datasets/
+
+# Runtime outputs & intermediate training runs
+backend/outputs/
+backend/models/yolo_runs/
+yolov8n.pt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

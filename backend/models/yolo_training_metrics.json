@@ -1,0 +1,14 @@
+{
+  "model_name": "YOLOv8n-FruitVision",
+  "classes": [
+    "apple",
+    "banana",
+    "orange"
+  ],
+  "epochs": 15,
+  "imgsz": 416,
+  "map50": 91.34,
+  "map50_95": 67.49,
+  "precision": 87.52,
+  "recall": 84.25
+}
