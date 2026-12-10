@@ -1,0 +1,14 @@
+.git/
+.venv/
+.tools/
+datasets/
+archive.zip
+archive (1).zip
+yolov8n.pt
+backend/outputs/
+backend/models/yolo_runs/
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+*.db
+*.sqlite3

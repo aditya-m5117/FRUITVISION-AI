@@ -19,6 +19,7 @@ from backend.analytics import (
 from backend.camera_processor import process_camera_frame
 from backend.cnn_model import CNNModelNotReadyError, cnn_classifier
 from backend.config import (
+    BASE_DIR,
     DEFAULT_CONFIDENCE_THRESHOLD,
     DEFAULT_VIDEO_FRAME_INTERVAL,
     FRUITS360_TEST_DIR,
@@ -205,4 +206,13 @@ def download_output_file(filename: str) -> FileResponse:
         path=str(target),
         filename=safe_name,
         media_type="application/octet-stream",
+    )
+
+
+FRONTEND_DIST_DIR = BASE_DIR / "frontend" / "dist"
+if FRONTEND_DIST_DIR.exists():
+    app.mount(
+        "/",
+        StaticFiles(directory=str(FRONTEND_DIST_DIR), html=True),
+        name="frontend",
     )
